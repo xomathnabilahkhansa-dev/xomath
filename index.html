@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>XO Math</title>
+
+
+<style>
+body{
+  margin:0;
+  font-family:sans-serif;
+  text-align:center;
+  background:#4f46e5;
+  color:white;
+}
+
+
+h1{margin:15px;font-size:32px;}
+
+
+button{
+  padding:14px 20px;
+  margin:10px;
+  font-size:20px;
+  border:none;
+  border-radius:12px;
+}
+
+
+.screen{display:none}
+#screen1{display:block}
+
+
+#boardWrapper{
+  position:relative;
+  max-width:520px;
+  margin:20px auto;
+}
+
+
+#board{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:12px;
+}
+
+
+.cell{
+  background:white;
+  color:black;
+  height:130px;
+  border-radius:14px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-size:36px;
+  font-weight:bold;
+}
+
+
+.x{color:red;}
+.o{color:blue;}
+
+
+.q{font-size:16px;}
+
+
+#line{
+  position:absolute;
+  height:6px;
+  background:yellow;
+  transform-origin:left center;
+  display:none;
+}
+
+
+#status{font-size:22px;margin-top:10px}
+#timer{font-size:26px;font-weight:bold}
+</style>
+</head>
+
+
+<body>
+
+
+<h1>XO Math</h1>
+
+
+<div id="screen1" class="screen">
+  <h2>Pilih Level</h2>
+  <button onclick="startGame('easy')">Easy</button><br>
+  <button onclick="startGame('medium')">Medium</button><br>
+  <button onclick="startGame('hard')">Hard</button>
+</div>
+
+
+<div id="screen2" class="screen">
+  <div id="status"></div>
+  <div id="timer"></div>
+
+
+  <div id="boardWrapper">
+    <div id="board"></div>
+    <div id="line"></div>
+  </div>
+</div>
+
+
+<script src="app.js"></script>
+
+
+</body>
+</html>
